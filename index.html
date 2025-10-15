@@ -1,86 +1,240 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
 
-    <link
-      rel="stylesheet"
-      href="./assets/bootstrap-5.3.8/css/bootstrap.min.css"
-    />
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
-  </head>
-  <body>
-    <header class="navbar d-flex justify-content-between">
-      <div class="container">
-        <div class="navbar-brand">
-          <img src="./assets/images/logo-2.png" alt="" />
-        </div>
-        <ul class="nav">
-          <li class="nav-item"><a href="" class="nav-link">Home</a></li>
-          <li class="nav-item"><a href="" class="nav-link">Pages</a></li>
-          <li class="nav-item"><a href="" class="nav-link">Menu</a></li>
-          <li class="nav-item"><a href="" class="nav-link">Blog</a></li>
-          <li class="nav-item"><a href="" class="nav-link">Shop</a></li>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <link rel="stylesheet" href="./assets/bootstrap-5.3.8/css/bootstrap.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <header class="navbar d-flex justify-content-between">
+    <div class="container">
+      <div class="navbar-brand">
+        <img src="./assets/images/logo-2.png" alt="logo-2" />
+      </div>
+      <ul class="nav">
+        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Pages</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Menu</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Blog</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Shop</a></li>
+      </ul>
+      <div class="attr-nav attr-box">
+        <ul>
+          <li class="dropdown">
+            <a href="#" class="" data-toggle="dropdown">
+              <i class="fas fa-shopping-cart"></i>
+
+              <span class="badge">3</span>
+            </a>
+
+          </li>
+          <li class="button res"><a href="">Reservation</a></li>
         </ul>
-        <div class="attr-nav attr-box">
-          <ul>
-            <li class="dropdown">
-              <a href="#" class="" data-toggle="dropdown">
-                <i class="fas fa-shopping-cart"></i>
+      </div>
+    </div>
+  </header>
 
-                <span class="badge">3</span>
-              </a>
-              <!-- <ul
-                    class="dropdown-menu cart-list animated fadeOutUp"
-                    style="display: none; opacity: 1"
-                  >
-                    <li>
-                      <div class="thumb">
-                        <a href="#" class="photo">
-                          <img src="assets/img/shop/1.png" alt="Thumb" />
-                        </a>
-                        <a href="#" class="remove-product">
-                          <i class="fas fa-times"></i>
-                        </a>
-                      </div>
-                      <div class="info">
-                        <h6><a href="#">Delica omtantur </a></h6>
-                        <p>2x - <span class="price">$99.99</span></p>
-                      </div>
-                    </li>
-                    <li>
-                      <div class="thumb">
-                        <a href="#" class="photo">
-                          <img src="assets/img/shop/2.png" alt="Thumb" />
-                        </a>
-                        <a href="#" class="remove-product">
-                          <i class="fas fa-times"></i>
-                        </a>
-                      </div>
-                      <div class="info">
-                        <h6><a href="#">Omnes ocurreret</a></h6>
-                        <p>1x - <span class="price">$33.33</span></p>
-                      </div>
-                    </li>
-                    <li class="total">
-                      <span class="pull-right"><strong>Total</strong>: $0.00</span>
-                      <a href="#" class="btn btn-default btn-cart">Cart</a>
-                      <a href="#" class="btn btn-default btn-cart">Checkout</a>
-                    </li>
-                  </ul> -->
-            </li>
-            <li class="button res"><a href="">Reservation</a></li>
-          </ul>
+
+  <!-- banner section start -->
+  <section id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./assets/images/deal/1.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./assets/images/deal/1.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="./assets/images/deal/2.jpg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    <div class="info">
+      <img src="./assets/images/illustration/19.png" alt="Image Not Found">
+    </div>
+  </section>
+
+  <!-- about section start  -->
+  <section class="about">
+    <div class="about-tittle">
+      <h4 class="sub-tittle"><img src="./assets/images/shape/17-2.png" alt="">ABOUT US
+        <img src="./assets/images/shape/18-2.png" alt="">
+      </h4>
+      <h2>The best burgers offer <br> a combination of tastes.</h2>
+    </div>
+    <div class="about-content ">
+      <div class="sub-continer">
+        <div class="img">
+          <img src="./assets/images/thumb/11.jpg" alt="img">
+        </div>
+        <div class="card1">
+          <div class="counter">
+            <h1>18+</h1>
+            <p>Types Of Bargar</p>
+          </div>
+          <img src="./assets/images/thumb/12.jpg" alt="">
         </div>
       </div>
-    </header>
+      <div class="detail">
+        <p>New had happen unable uneasy. Drawings can followed improved out sociable not. Earnestly so do instantly
+          pretended. See general few civilly amiable pleased account carried. Excellence projecting is devonshire
+          dispatched remarkably on estimating.</p>
 
-    <script src="./assets/bootstrap-5.3.8/js/bootstrap.bundle.min.js"></script>
-  </body>
+        <div class="card-3">
+          <div class="card-section">
+            <div class="icon">
+              <img src="./assets/images/icon/21.png" alt="Icon">
+            </div>
+            <h2>Online Food Delivery</h2>
+            <p>Excellence projecting is devonshire <br> dispatched remarkably on estimating.</p>
+          </div>
+        </div>
+        <div class="card-3">
+          <div class="icon">
+            <img src="./assets/images/icon/22.png" alt="Icon">
+          </div>
+          <h2 style="left: 50px;">Authentic food</h2>
+          <p>Regularity projecting is devonshire <br>dispatched remarkably on estimating</p>
+        </div>
+      </div>
+    </div>
+    <div class="shape">
+      <img src="./assets/images/shape/23.png" alt="Image Not Found">
+    </div>
+  </section>
+  <!-- oper section -->
+  <section class="food-section">
+    <div>
+      <div class="about-tittle">
+        <h4 class="sub-tittle"><img src="./assets/images/shape/17-2.png" alt="">Our Special
+          <img src="./assets/images/shape/18-2.png" alt="">
+        </h4>
+        <h2>Popular Burger</h2>
+      </div>
+      <div class="food-cards">
+        <div class="food-1">
+          <div class="order-1">
+            <img src="./assets/images/shope/9.png" alt="">
+          </div>
+          <div class="order-detail">
+            <h4><a href="shop-single.html">Hamburger</a></h4>
+            <div class="price-rate">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h5>$20</h5>
+            </div>
+            <p>The hamburger is the <br> original and the best- <br>known burger to date</p>
+          </div>
+        </div>
+
+
+        <div class="food-1">
+          <div class="order-1">
+            <img src="./assets/images/shope/10.png" alt="">
+          </div>
+          <div class="order-detail">
+            <h4><a href="shop-single.html">Chicken Burger.</a></h4>
+            <div class="price-rate">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h5>$20</h5>
+            </div>
+            <p>The hamburger is the <br> original and the best- <br>known burger to date</p>
+          </div>
+        </div>
+
+        <div class="food-1">
+          <div class="order-1">
+            <img src="./assets/images/shope/11.png" alt="">
+          </div>
+          <div class="order-detail">
+            <h4><a href="shop-single.html">Cheese Burger</a></h4>
+            <div class="price-rate">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h5>$20</h5>
+            </div>
+            <p>The hamburger is the <br> original and the best- <br>known burger to date</p>
+          </div>
+        </div>
+
+        <div class="food-1">
+          <div class="order-1">
+            <img src="./assets/images/shope/12.png" alt="">
+          </div>
+          <div class="order-detail">
+            <h4><a href="shop-single.html">Bacon Burger</a></h4>
+            <div class="price-rate">
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <h5>$20</h5>
+            </div>
+            <p>The hamburger is the <br> original and the best- <br>known burger to date</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- offer Section -->
+  <section class="offer-50">
+    <div class="Special-1">
+      <img src="./assets/images/deal/1.jpg" alt="">
+      <div class="offers">
+        <h1>$35.00</h1>
+        <div class="name-list">
+          <h4>Eat Sleep And</h4>
+          <h2>Dream  <br>Burger</h2>
+        </div>
+        <button class="btn">Accept This Deal</button>
+      </div>
+    </div>
+    <div class="Special-2">
+      <img src="./assets/images/deal/2.jpg" alt="">
+      <div class="offer2">
+        <h1>50 <br> Off</h1>
+        <div class="name-list">
+          <h4>Best deal ever</h4>
+          <h2>Luger <br>Burger</h2>
+        </div>
+        <button class="btn">Accept This Deal</button>
+      </div>
+    </div>
+  </section>
+
+
+
+  <script src="./assets/bootstrap-5.3.8/js/bootstrap.bundle.min.js"></script>
+</body>
+
 </html>

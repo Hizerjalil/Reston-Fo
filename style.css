@@ -15,6 +15,8 @@ ul {
 Header section styling
 =========================================================================*/
 .navbar {
+  position: fixed;
+  width: 100%;
   z-index: 100;
   padding: 10px 0;
   background-color: #ffffff;
@@ -28,18 +30,22 @@ Header section styling
   height: 60px;
 }
 .nav .nav-link {
-  font-size: 17px;
+  font-size: 23px;
   font-weight: 600;
   line-height: 31px;
   padding: 28px 15px;
   color: #232323;
+  gap: 60px;
+}
+.nav-link:hover {
+  color: #ff6600; /* change text color */
 }
 .attr-box ul {
   display: flex;
   /* height: 20vh; */
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 60px;
   padding-top: 20px;
   list-style: none;
 }
@@ -85,7 +91,221 @@ Header section styling
   transition: all 0.3s ease;
 }
 
-.attr-box ul .button a:hover{
- background-color: #232323;
- 
+.attr-box ul .button a:hover {
+  background-color: #0e0202;
+}
+#carouselExampleRide {
+  margin-top: 10px;
+  position: relative;
+  border: 2px solid rgb(99, 31, 31);
+  border-radius: 25px;
+  margin: 0px 50px 0px 50px;
+  overflow: hidden;
+}
+#carouselExampleRide img {
+  border-radius: 20px;
+}
+
+.info {
+  position: absolute;
+  top: 20%;
+}
+
+/*  about section start  */
+.about {
+  padding: 100px 0;
+}
+.about-tittle {
+  text-align: center;
+}
+.sub-tittle {
+  font-size: 20px;
+  color: hsla(6, 93%, 48%, 0.963);
+}
+
+.sub-tittle img {
+  height: 15px;
+  width: 100px;
+}
+.about-tittle h2 {
+  font-size: 50px;
+}
+.about-content {
+  display: flex;
+}
+.sub-continer {
+  border: none;
+  display: flex;
+}
+.sub-continer img {
+  height: 450px;
+  margin: 40px 25px 20px;
+  width: 300px;
+  border-radius: 5%;
+}
+
+.counter {
+  text-align: center;
+  padding: 50px;
+  width: 250px;
+  height: 150px;
+  background-color: #eb0d0de2;
+  border-radius: 5px;
+  color: white;
+}
+.card1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+.card1 img {
+  margin: 2px 0;
+  border: none;
+  height: 300px;
+  width: 250px;
+  border-radius: 5px;
+}
+.detail p {
+  height: 100px;
+  width: 500px;
+  margin: 30px 60px;
+}
+.card-3 {
+  margin-left: 20px;
+  border-top: 1px solid #dddddd;
+  display: flex;
+  border-left: 1px solid #dddddd;
+  padding: 10px;
+  position: relative;
+  flex-direction: row;
+}
+
+.icon img {
+  position: absolute;
+  top: 30px;
+  background-color: #0e0202;
+  border-radius: 50%;
+  height: auto;
+  width: 50px;
+}
+.shape img {
+  position: absolute;
+  margin: 0px 20px;
+  height: 300px;
+  width: 300px;
+  justify-content: left;
+}
+/* oper section  */
+.food-section {
+  width: 100%;
+  padding: 100px 0;
+  position: relative;
+  top: 0px;
+  bottom: 0px;
+  background-color: #ebe7e7;
+  text-align: center;
+  justify-content: center;
+  justify-items: center;
+}
+.food-cards {
+  display: flex;
+}
+.food-1:hover {
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.food-1 img {
+  padding: 40px;
+  height: 300px;
+  width: 300px;
+}
+.order-detail a {
+  color: #0e0202;
+}
+.price-rate {
+  display: flex;
+  width: 50%;
+  text-align: center;
+  font-size: 10px;
+  color: #ffb300;
+  border: 1px solid #cccccc;
+  border-radius: 3px;
+  border-right: none;
+  justify-content: center;
+  justify-items: center;
+}
+.price-rate h5 {
+  background-color: #e7272d;
+}
+
+/* offer section */
+
+.offer-50 {
+  display: flex;
+  justify-content: center;
+  background-color: #0e0202;
+}
+.Special-1 {
+  display: inline-block;
+  position: relative;
+}
+.Special-1 img {
+  height: 500px;
+  width: 500px;
+  margin: 80px 20px 30px 30px;
+  border-radius: 20px;
+  display: block;
+}
+.offers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: absolute;
+  top: 10px;/* move from top */
+  left: 100px; /* move from left */
+  color: white;
+}
+.offers h1{
+  font-weight:800px;
+  font-size: 40px;
+  line-height: 36px;
+  margin: 100px 0 0 150px;
+
+}
+.offers h4{
+  font-weight: 600px;
+ font-size: 20px;
+  margin: 70px 0 0 50px;
+
+
+}
+.offers h2{
+  text-align: center;
+  font-size: 65px;
+  
+}
+.offers .btn{
+  position: absolute;
+  font-size: 18px;
+  line-height: 29px;
+  font-weight: 600px;
+  border-radius: 40px;
+  background-color: #ffffff;
+  margin: 500px 0 0 50px;
+}
+.offers .btn:hover{
+  background-color: red;
+}
+.Special-2{
+    display: inline-block;
+  position: relative;
+}
+.Special-2 img {
+  height: 500px;
+  width: 500px;
+  margin: 80px 20px 30px 30px;
+  border-radius: 20px;
+  display: block;
 }
